@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shop Name</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        section {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        .info p {
+            line-height: 1.6;
+        }
+
+        .map {
+            margin-top: 20px;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Your Shop Name</h1>
+    <p>Your tagline or short description</p>
+</header>
+
+<section class="info">
+    <h2>About Our Shop</h2>
+    <p>
+        Welcome to <strong>Your Shop Name</strong>. We provide high-quality products
+        and excellent customer service. Visit us for the best deals and friendly support.
+    </p>
+
+    <h2>Shop Details</h2>
+    <p><strong>📍 Address:</strong> Your full shop address here</p>
+    <p><strong>📞 Phone:</strong> +91-XXXXXXXXXX</p>
+    <p><strong>📧 Email:</strong> yourshop@email.com</p>
+    <p><strong>🕒 Business Hours:</strong> Mon – Sat, 9:00 AM – 8:00 PM</p>
+
+    <h2>Our Location</h2>
+    <div class="map">
+        <!-- Replace the src URL with your Google Maps embed link -->
+        <iframe 
+            src="https://www.google.com/maps?q=Your+Shop+Address&output=embed"
+            width="100%" 
+            height="300" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Your Shop Name | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
